@@ -7,12 +7,15 @@
   - If you get a Microsoft Defender pop up you'll need to select Run Anyway (and allow changes)
   - Default install location is `C:\Blitz3D`
     - Make a note of where you install it for the next step
-- Copy all .decls files from [the scpcb repo](https://github.com/KaliDitzy/scpcb/) into `...Blitz3D/userlibs`
-- Unzip [mavless_bin.zip from the scpcb repo](https://github.com/KaliDitzy/scpcb/blob/master/mavless_bin.zip) (1.20 MB)
+- Make a local clone of the [the scpcb repo](https://github.com/KaliDitzy/scpcb/)
+  - Copy all .decls files from [the scpcb repo](https://github.com/KaliDitzy/scpcb/) into `...Blitz3D/userlibs`
+  - Unzip [mavless_bin.zip from the scpcb repo](https://github.com/KaliDitzy/scpcb/blob/master/mavless_bin.zip) (1.20 MB)
   - Copy over the contained 'bin' folder from mavless_bin.zip to `...Blitz3D/` and choose replace files to update the contents of `...Blitz3D/bin`
+  - In Blitz3D open the "Main.bb" from the scpcb repo
+    - Choose Program > Create Executable
+      - Name it whatever you want and keep track of where it is for the next step
 - Download the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB) for x64 hardware (generally won't be very stable otherwise)
-  - Unzip and run `4gb_patch.exe` and select the `SCP - Containment Breach.exe` file to patch it
-  - By default this will be `C:...SCP - Containment Breach.exe`
+  - Unzip and run `4gb_patch.exe` and select the .exe file you created with Blitz3D to patch it
   - It should notify you that the .exe has been successfully patched
 
 
