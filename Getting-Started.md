@@ -2,18 +2,19 @@
 > Containment Breach is a very old and very unstable game by modern standards. Getting it to compile is very hard compared to other games, it's written with outdated (or now nonexistent!!) software, and for anything above Windows 7 you'll have to fight to get it to obey you. I got it working on Windows 10, but it took a full week.<sup>[1]</sup>
 
 ### Steps
-- Install [Blitz3D from itch.io](https://blitzresearch.itch.io/blitz3d)
+- Install [Blitz3D from itch.io](https://blitzresearch.itch.io/blitz3d) (23.9 MB)
   - Suggested contribution is $15; it's possible to download for free as well
   - If you get a Microsoft Defender pop up you'll need to select Run Anyway (and allow changes)
   - Default install location is `C:\Blitz3D`
     - Make a note of where you install it for the next step
+- Copy all .decls files from [the scpcb repo](https://github.com/KaliDitzy/scpcb/) into `...Blitz3D/userlibs`
+- Unzip [mavless_bin.zip from the scpcb repo](https://github.com/KaliDitzy/scpcb/blob/master/mavless_bin.zip) (1.20 MB)
+  - Copy over the contained 'bin' folder from mavless_bin.zip to `...Blitz3D/` and choose replace files to update the contents of `...Blitz3D/bin`
 - Download the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB) for x64 hardware (generally won't be very stable otherwise)
-  - Unzip and run `4gb_patch.exe` and select the `Blitz3D.exe` file to patch it
-  - By default this will be `C:\Blitz3D\Blitz3D.exe`
+  - Unzip and run `4gb_patch.exe` and select the `SCP - Containment Breach.exe` file to patch it
+  - By default this will be `C:...SCP - Containment Breach.exe`
   - It should notify you that the .exe has been successfully patched
-- Download [mavless_bin.zip](https://www.dropbox.com/s/6pvl4sdldd8kxqy/mavless_bin.zip?dl=1) (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
-- The repo contains .decls files, place these the userlibs folder of Blitz3D.
-- [download the source code from GitHub](https://github.com/Regalis11/scpcb/archive/master.zip). Unzip the folder "scpcb-master" in a place of your choice; this will be your working directory to house the source code for the game and where you'll be keeping the changes to the game.
+
 
 the .exe that the source code comes with is outdated (its the v1.3.11 .exe), when v1.3.12 comes around it will be updated.
 
