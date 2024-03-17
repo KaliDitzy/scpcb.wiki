@@ -3,7 +3,7 @@
 1. Header ("RoomMesh")
 2. Lightmap Texture ("xxx_lm", or if there are multiple: "xxx_lmX" or "xxx_lm_X")
 2. * Recurring mesh definitions
-   1. Texture of mesh (ie. "tilefloor.jpg")
+   1. Texture of mesh (ie. "concretefloor.jpg")
    2. Mesh data
 3. * Recurring entity definitions
    1. Name of entity (ie. "light")
