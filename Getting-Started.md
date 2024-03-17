@@ -3,7 +3,11 @@
 
 ### Steps
 - Install [Blitz3D from itch.io](https://blitzresearch.itch.io/blitz3d)
-- Install the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB, #todo add link) for x64 hardware (generally won't be very stable otherwise). When compiling, run it and select the compiled .exe file to patch it.
+  - Suggested contribution is $15; it's possible to download for free as well
+  - If you get a Microsoft Defender pop up you'll need to select Run Anyway (and allow changes)
+  - Default install location is `C:\Blitz3D`
+- Install the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB) for x64 hardware (generally won't be very stable otherwise)
+  - When compiling, run it and select the compiled .exe file to patch it
 - Download [mavless_bin.zip](https://www.dropbox.com/s/6pvl4sdldd8kxqy/mavless_bin.zip?dl=1) (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
 - The repo contains .decls files, place these the userlibs folder of Blitz3D.
 
