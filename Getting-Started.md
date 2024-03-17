@@ -1,5 +1,3 @@
-This branch of _SCP - Containment Breach_ is made independently of the supervision of Undertow or Third Subdivison, continuing the main game in Blitz3D as opposed to migrating to admittedly better engines.
-
 ## Installation
 > Containment Breach is a very old and very unstable game by modern standards. Getting it to compile is very hard compared to other games, it's written with outdated (or now nonexistent!!) software, and for anything above Windows 7 you'll have to fight to get it to obey you. I got it working on Windows 10, but it took a full week.<sup>[1]</sup>
 
