@@ -8,7 +8,8 @@ This branch of _SCP - Containment Breach_ is made independently of the supervisi
 - Install the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB, #todo add link) for x64 hardware (generally won't be very stable otherwise). When compiling, run it and select the compiled .exe file to patch it.
 - Download [mavless_bin.zip](https://www.dropbox.com/s/6pvl4sdldd8kxqy/mavless_bin.zip?dl=1) (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
 - The repo contains .decls files, place these the userlibs folder of Blitz3D.
-the .exe that the source code comes with is outdated (its the v.1.3.11 exe)
+
+the .exe that the source code comes with is outdated (its the v1.3.11 .exe), when v1.3.12 comes around it will be updated.
 
 Use [CBRE-EX](https://github.com/AnalogFeelings/cbre-ex) for making rooms instead of Worldcraft or Sledge/CBRE.
 
