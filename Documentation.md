@@ -7,7 +7,9 @@
    2. Mesh data
 3. * Recurring entity definitions
    1. Name of entity (ie. "light")
-   2. Any data that entity may hold (float, integer, vector3, color255, etc)
+   2. Any data that entity may hold (Float, Integer, Boolean, Vector3, Color255, String)
 4. Optional Footer ("EOF" can be seen, but not actually read by the game)
 ### HexEd.it View of Simple Example
 ![image](https://github.com/KaliDitzy/scpcb/assets/132636591/4ffb1db0-ce74-4965-a47f-aad55a4ee8ea)
+This is a file named *cube.rmesh*, in it is a simple mesh of a *128x128x128 unit* cube, with a light entity placed at *(0, 192, 0)*.
+The light entity only has 2 *KeyValue*s, so its data is pretty simple, containing only its position, its range, its color as a Color255 (which appears to be represented via a String), and its intensity (in that order).
