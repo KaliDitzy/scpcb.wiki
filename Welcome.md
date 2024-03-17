@@ -5,12 +5,12 @@ This branch of _SCP - Containment Breach_ is made independently of the supervisi
 
 ### Steps
 - Install [Blitz3D from itch.io](https://blitzresearch.itch.io/blitz3d)
-- Install this 4GB patch (44.00 KB, #todo add link) for x64 hardware (generally won't run stably otherwise)
+- Install the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB, #todo add link) for x64 hardware (generally won't be very stable otherwise). When compiling, run it and select the compiled .exe file to patch it.
 - Download mavless_bin.zip (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
 - The repo contains .decls files, place these the userlibs folder of Blitz3D.
 the .exe that the source code comes with is outdated (its the v.1.3.11 exe)
 
-we don't use Sledge; we use [CBRE-EX](https://github.com/AnalogFeelings/cbre-ex) for making rooms
+Use [CBRE-EX](https://github.com/AnalogFeelings/cbre-ex) for making rooms instead of Worldcraft or Sledge/CBRE.
 
 
 [1]: <https://undertowgames.com/forum/viewtopic.php?t=11095> "Modding CB in 2019 - An updated guide for 1.3.11"
