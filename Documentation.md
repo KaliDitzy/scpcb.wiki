@@ -15,3 +15,5 @@ This is a file named *cube.rmesh*, in it is a simple mesh of a *128x128x128 unit
 The light entity only has 4 *KeyValue*s, so its data is pretty simple, containing only its position, its range, its color as a Color255 (which appears to be represented via a String), and its intensity (in that order).
 ### Unknowns
 It's currently unknown (to me, [KaliDitzy](https://github.com/KaliDitzy), at least) as to how the game is able to get the names of the *KeyValue*s, but this is something we'll learn later on.
+#### ???
+![image](https://github.com/KaliDitzy/scpcb/assets/132636591/c37f0def-6a2b-43d8-92a5-fc8aac521186)
