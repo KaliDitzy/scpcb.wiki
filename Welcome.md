@@ -6,7 +6,7 @@ This branch of _SCP - Containment Breach_ is made independently of the supervisi
 ### Steps
 - Install [Blitz3D from itch.io](https://blitzresearch.itch.io/blitz3d)
 - Install this 4GB patch (44.00 KB, #todo add link) for x64 hardware (generally won't run stably otherwise)
-- ??? mavless_bin.zip (1.20 MB) for SCP (#todo put where/do what with?)
+- Download mavless_bin.zip (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
 - .decls files (#todo ???) place in the userlibs folder of Blitz3D
 the .exe that the source code comes with is outdated (its the v.1.3.11 exe)
 
