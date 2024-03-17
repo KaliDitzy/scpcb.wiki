@@ -6,10 +6,14 @@
   - Suggested contribution is $15; it's possible to download for free as well
   - If you get a Microsoft Defender pop up you'll need to select Run Anyway (and allow changes)
   - Default install location is `C:\Blitz3D`
-- Install the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB) for x64 hardware (generally won't be very stable otherwise)
-  - When compiling, run it and select the compiled .exe file to patch it
+    - Make a note of where you install it for the next step
+- Download the [4GB patch](https://ntcore.com/files/4gb_patch.zip) (44.00 KB) for x64 hardware (generally won't be very stable otherwise)
+  - Unzip and run `4gb_patch.exe` and select the `Blitz3D.exe` file to patch it
+  - By default this will be `C:\Blitz3D\Blitz3D.exe`
+  - It should notify you that the .exe has been successfully patched
 - Download [mavless_bin.zip](https://www.dropbox.com/s/6pvl4sdldd8kxqy/mavless_bin.zip?dl=1) (1.20 MB) and place the contained 'bin' folder inside of the Blitz3D folder, replace files as necessary.
 - The repo contains .decls files, place these the userlibs folder of Blitz3D.
+- [download the source code from GitHub](https://github.com/Regalis11/scpcb/archive/master.zip). Unzip the folder "scpcb-master" in a place of your choice; this will be your working directory to house the source code for the game and where you'll be keeping the changes to the game.
 
 the .exe that the source code comes with is outdated (its the v1.3.11 .exe), when v1.3.12 comes around it will be updated.
 
